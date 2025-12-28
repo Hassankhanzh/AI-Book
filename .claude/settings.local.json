@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(sp.tasks)",
+      "Bash(python -c \"import sys; print\\(sys.path\\)\")",
+      "Bash(uv run python -c \"import cohere; print\\(''Cohere imported successfully''\\)\")",
+      "Bash(uv run python -c \"import main; print\\(''Main module imported successfully''\\)\")",
+      "Bash(uv run pytest test_chunking.py -v)"
+    ]
+  }
+}
